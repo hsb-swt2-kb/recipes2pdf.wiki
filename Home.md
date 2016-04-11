@@ -15,7 +15,20 @@
 
 ###Formatierungen
 - Einrückung mit 4 Leerzeichen
-- Offene geschweifte Klammern stehen in der gleichen Zeile wie die Operation ( if(...){ , methode(){ , etc )
+- Offene geschweifte Klammern stehen in der gleichen Zeile wie die Operation 
+  
+(z.B.
+  
+if(){  
+  
+    if(){
+  
+        ...
+  
+    }
+  
+})
+
 - Geschlossene geschweifte Klammern bekommen eine eigene Zeile und stehen in Höhe des Codeblocks, den sie schließen
 
 -> Config-File für Einrückung ist unter https://github.com/hsb-swt2-kb/recipes2pdf/blob/master/.editorconfig bzw. im root-directory des Repos zu finden
@@ -48,11 +61,17 @@ Kommentar NOTWENDIG: variable methodXYZ(variable, variable, variable)
 - 4 spaces are used as indent
 - Left curly brackets are used in the same line as the operation (i.e. if(...){ , method(){ , etc )
 - Right curly brackets get their own line and are placed with the same indent as the operation they belong to 
+  
 (i.e.
-if(){
+  
+if(){  
+  
     if(){
+  
         ...
+  
     }
+  
 })
 
 -> Config-file for the indent is found here: https://github.com/hsb-swt2-kb/recipes2pdf/blob/master/.editorconfig 
