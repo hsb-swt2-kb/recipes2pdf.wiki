@@ -14,7 +14,7 @@
 
 ###Format
 - 4 spaces are used as indent
-- Left curly brackets are used in the same line as the operation (i.e. if(...){ , method(){ , etc )
+- Left curly brackets are used in the same line as the operation
 - Right curly brackets get their own line and are placed with the same indent as the operation they belong to 
 
 Brackets example:
@@ -32,6 +32,6 @@ or in the root-directory of the repository
 ###Comments
 - Comments need to be in english
 - Long or complex portions of code need explaining comments
-- What needs a comment? Everything not obvious (Explaining names lessen the comment effort!). 
-NO comment needed: getName(), setName(String)
+- What needs a comment? Everything not obvious (Explaining names lessen the comment effort!).   
+NO comment needed: getName(), setName(String)  
 Comment NEEDED: variable methodXYZ(variable, variable, variable)
