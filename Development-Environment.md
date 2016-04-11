@@ -27,7 +27,7 @@ Make changes, build, execute class with main method. Repeat
 ### Instrumentation failed
 There is a bug in the instrumentation plugin for gradle that is neccessary for the database orm library: after executing build the gradle daemon crashes. A second build is not possible for some minutes.
 
-[[images/intellij-gradle-instrumentation-failed.png]]
+[[images/dev-environment/intellij-gradle-instrumentation-failed.png]]
 
 Workaround:
 Calling gradle with command line argument `--no-daemon` is a workaround to build as often as you want to. You can add this to your default run configuration for the project.
