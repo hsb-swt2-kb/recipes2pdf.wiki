@@ -10,7 +10,7 @@ Code and comments need to be in english!
 - Classes must start with a capital letter (i.e. BaseClass)
 - Abstract classes must start with a capital "A" (i.e. ABaseClass)
 - Interfaces must start with a capital "I" (i.e. IBaseClass)
-- Methods must start with a lower case letter  (i.e. getName())
+- Methods must start with a lower case letter and an action  (i.e. getName(), defineData(), startConverter())
 - Variables must start with a lower case letter (i.e. veryLongVariableName)
 
 ##Format
