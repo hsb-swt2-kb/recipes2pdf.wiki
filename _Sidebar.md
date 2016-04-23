@@ -1,1 +1,1 @@
-[[images/logo/icon_small.png]]
+[[images/logo/icon_bg.png]]
