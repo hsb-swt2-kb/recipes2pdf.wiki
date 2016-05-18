@@ -29,8 +29,10 @@ There is a bug in the instrumentation plugin for gradle that is neccessary for t
 
 [[images/dev-environment/intellij-gradle-instrumentation-failed.png]]
 
-Workaround:
+####Workaround:
 Calling gradle with command line argument `--no-daemon` is a workaround to build as often as you want to. You can add this to your default run configuration for the project. That way `gradle build` is executed whenever you run the code. This has a positive side-effect: You don't need to use the gradle sidebar to do this.
 
 [[images/dev-environment/intellij-gradle-instrumentation-workaround.png]]
 
+####Workaround2:
+Executing `gradlew --stop` Stops all deamons. After this you can use `gradle buid` (and the gradle sidebar) as normal.
